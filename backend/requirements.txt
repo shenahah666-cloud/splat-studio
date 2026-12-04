@@ -1,0 +1,14 @@
+# Install a GPU-compatible PyTorch and torchvision build before these packages.
+fastapi==0.162.5
+uvicorn==0.54.0
+python-multipart==0.0.32
+numpy==2.2.6
+Pillow==12.3.0
+scipy==1.15.3
+opencv-python-headless==5.1.0.95
+pycolmap==4.2.1
+rembg[cpu]==2.0.69
+onnxruntime==1.23.2
+huggingface-hub==2.5.0
+einops==0.8.2
+safetensors==0.8.0

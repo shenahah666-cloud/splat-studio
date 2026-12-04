@@ -1,0 +1,19 @@
+# Local jobs, original media, and generated models
+/workspace/
+
+/bin/brush/
+/node_modules/
+**/node_modules/
+/frontend/dist/
+*.tsbuildinfo
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+.env
+.env.*
+!.env.example
+*.log
